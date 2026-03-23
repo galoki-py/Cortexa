@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  /* Premium Nuanced Palette */
+  --color-background: #FFFFFF;        /* Pure base */
+  --color-foreground: #1D1D1F;        /* Apple's deep charcoal, easier on eyes than pure black */
+  
+  --color-secondary: #F5F5F7;         /* Light grey for subtle backgrounds/cards */
+  --color-tertiary: #E8E8ED;          /* Slightly darker grey for borders and hover states */
+  
+  --color-accent: #86868B;            /* Muted grey for metadata and secondary text */
+  --color-glass: rgba(255, 255, 255, 0.7); /* For future-proofing subtle overlays */
+  
+  /* Typography */
+  --font-sans: "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+}
+
+:root {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth transitions for a 'vibe' */
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  letter-spacing: -0.015em; /* Subtle Apple-style letter spacing */
+}
